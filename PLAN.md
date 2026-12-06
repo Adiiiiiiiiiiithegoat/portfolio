@@ -40,3 +40,4 @@
 - [x] Chessy + efficientextractor as Selected cards (code links only)
 - [x] supergroupchat + ASCII Arena in More projects; Postgres chip
 - [x] Screenshot check at 1440/390, no overflow
+- [x] Reorder Selected: HAVEN, Insurance Automation, Chessy, efx, supergroupchat, then the rest
