@@ -35,3 +35,8 @@
 - [x] Hero stat for 180DC NITK selection (teal)
 - [x] Inventory & Stock Tracker promoted to a wide Selected card with 180DC badge
 - [x] More projects as a 3-up row; teal 180DC award marker
+
+## New projects (Dec 2026)
+- [x] Chessy + efficientextractor as Selected cards (code links only)
+- [x] supergroupchat + ASCII Arena in More projects; Postgres chip
+- [x] Screenshot check at 1440/390, no overflow
